@@ -1,10 +1,7 @@
+
 name: Build Android APK
 
 on:
-  push:
-    branches: [ '**' ]
-  pull_request:
-    branches: [ '**' ]
   workflow_dispatch:
 
 env:
@@ -74,3 +71,4 @@ jobs:
           name: android-apk
           path: 'UAV/bin/Release/net10.0-android/publish/*.apk'
           retention-days: 1
+          
